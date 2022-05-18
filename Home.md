@@ -1,3 +1,3 @@
 Welcome to the ProjectXenophage wiki!
 
-WIP.
+The purpose of this wiki is to document the various functionality of the functions and scripts used in Project Xenophage. You can navigate the wiki by using the links on the right side panel. 
