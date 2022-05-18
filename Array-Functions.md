@@ -39,7 +39,7 @@
  |----------------|------|-------|------------|
  | xsetActionState| mob slice | integer | unused.
  | xsetcrouching| mob slice | integer | Sets if the slice is crouching or not. 1 if yes, 0 if no.
- | xsetCurrentDirection| mob slice | integer | Sets the current facing direction of the slice. See directions.
+ | xsetCurrentDirection| mob slice | integer | Sets the current facing direction of the slice. See [directions](https://github.com/rue9x/ProjectXenophage/wiki/Directions-Reference).
  | xsetCurrentHorizontalSpeed| mob slice | integer | (Unused?) Set the current horizontal speed of the slice. 
  | xsetCurrentJumpHangtime| mob slice | integer | Set the current jump hangtime of the slice.
  | xsetCurrentVelocity| mob slice | integer | Set the current velocity of the slice.
@@ -56,7 +56,7 @@
  | xsetshooting| mob slice | integer | Set if the slice is considered to be shooting or not. 1 if yes, 0 if no.
  | xsetShootSpeed| mob slice | integer | Set the shooting speed (time between shots) of the slice.
  | xgetActionState| mob slice | | unused.
- | xgetCurrentDirection| mob slice | | Returns the current facing direction of the slice (see directions)
+ | xgetCurrentDirection| mob slice | | Returns the current facing direction of the slice (see [directions](https://github.com/rue9x/ProjectXenophage/wiki/Directions-Reference))
  | xgetCurrentFrame| mob slice | | Return the current animation frame.
  | xgetCurrentHorizontalSpeed| mob slice | | Return the current horizontal movement speed.
  | xgetCurrentJumpHangtime| mob slice | | Return the current horizontal hangtime. 
