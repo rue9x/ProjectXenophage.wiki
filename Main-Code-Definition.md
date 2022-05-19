@@ -1,3 +1,5 @@
+This page defines the functions used in Xenophage.hss. The way that this file works is mostly through the gameloop -- the room calls initalizeRoom, which them calls the gameloop, which then loops between tickEvent and drawEvent every frame. Lots of things happen on the tickEvent and the drawEvent. These things are defined below. Some of the functions used within these functions can also be found within the additional required script files, which are documented elsewhere on the wiki. 
+
 ## Utility Functions
 |Function|args|Description|
 |--------|---------|------|
