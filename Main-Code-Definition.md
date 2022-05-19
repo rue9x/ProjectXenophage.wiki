@@ -29,7 +29,7 @@ This page defines the functions used in Xenophage.hss. The way that this file wo
 |--------|---------|------|
 |placePlayerAtHero| | Places the player mob slice on top of the OHR Hero (leader). Useful for quickly relocating the player.
 |launchPlayerJump| |Initiates the players jump (checks to see if it's possible to jump, then sets jump to true).
-|movePlayer|direction, amount|Try to move the player in the specified direction (see directions). Amount is optional (defaults to 4), indicating how far to move in pixels per tick.
+|movePlayer|direction, amount|Try to move the player in the specified direction (see [directions](https://github.com/rue9x/ProjectXenophage/wiki/Directions-Reference)). Amount is optional (defaults to 4), indicating how far to move in pixels per tick.
 |checkSlopes| |Returns a slope offset (y coordinate) of how high or low to move the player if on a slope (zone 2).
 |fallPlayer| | Attempts to make the player fall if the conditions are correct (not on the ground, not jumping, etc).
 |handlePlayerJump | | Attempts to make the player jump (state is set to jumping, not falling, etc).
